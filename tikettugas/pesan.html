@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <s>
+        <link rel="stylesheet" href="style.css">
+    </s>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="navbar">
+        <img src="logoo.png" alt="logo" class="logo">
+        <div class="topnav">
+            <a href="#" class="topnav">Movie</a>
+            <a href="#" class="topnav">Food</a>
+            <a href="#" class="topnav">Cinema</a>
+        </div>
+    </div>
+
+    <div class="Card">
+        <h1 class="judulpesan">Pesan Tiketmu Disini!</h1>
+        <form>
+            <label for="nama" class="labelpesan">Nama Lengkap :</label><br>
+            <input type="text" id="nama" name="nama" class="inputpesan"><br><br>
+
+            <label for="jumlah" class="labelpesan">Jumlah Tiket :</label><br>
+            <input type="number" id="jumlah" name="jumlah" class="inputpesan"><br><br>
+
+            <label for="tanggal" class="labelpesan">Tanggal Nonton :</label><br>
+            <input type="date" id="tanggal" name="tanggal" class="inputpesan"><br><br>
+
+            <label for="waktu" class="labelpesan">Waktu Nonton :</label><br>
+            <select id="waktu" name="waktu" class="inputpesan">
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="01:00 PM">01:00 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+                <option value="07:00 PM">07:00 PM</option>
+            </select><br><br>
+
+            <input type="submit" value="Pesan Sekarang!" class="tombolpesan" onclick="alert('Pembayaran Berhasil! Tiket dikirim ke email Anda.')">
+        </form>
+    </div>
+</body>
+
+</html>
